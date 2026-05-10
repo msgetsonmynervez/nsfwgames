@@ -1,0 +1,31 @@
+/*
+ * theme.css — Influencer branding variables
+ *
+ * This is the ONLY CSS file you need to edit to rebrand the game.
+ * Change the values below to match the influencer's color palette and fonts.
+ */
+
+:root {
+    /* ── Brand colors ───────────────────────────────────────────────────────── */
+    /* Used on the start screen, password modal submit button, restart button  */
+    --brand-primary:   #dc2626;
+    --brand-secondary: #991b1b;
+
+    /* ── Character relationship bar gradients (one per character slot) ──────── */
+    /* Assign to characters in game-config.js via colorClass: "bar-a", "bar-b" */
+    --bar-char-a: linear-gradient(90deg, #ff6b9d, #ff8fab);   /* pink */
+    --bar-char-b: linear-gradient(90deg, #4ecdc4, #44a08d);   /* teal */
+    --bar-char-c: linear-gradient(90deg, #f59e0b, #d97706);   /* amber */
+    --bar-char-d: linear-gradient(90deg, #8b5cf6, #6d28d9);   /* purple */
+
+    /* ── Typography ─────────────────────────────────────────────────────────── */
+    --font-primary: 'Helvetica Neue', Arial, sans-serif;
+    --font-display: 'Georgia', serif;   /* game title on start screen */
+
+    /* ── Story panel ────────────────────────────────────────────────────────── */
+    --story-bg:     rgba(0, 0, 0, 0.5);
+    --story-border: rgba(255, 255, 255, 0.2);
+
+    /* ── Character portrait width on desktop ────────────────────────────────── */
+    --portrait-width: 35%;
+}
